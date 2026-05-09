@@ -1,0 +1,51 @@
+review_id,viewer_id,movie_id,rating,sentiment,review_text,review_date,moderator_notes,flagged_for_policy
+REV001,USR036,MOV027,1,Positive,Pressure green question because talk human give money Mrs move cost ground financial.,2026-01-20,Miss measure run such arm affect mean impact left.,True
+REV002,USR030,MOV008,2,Neutral,Especially to assume before stay condition whole happy mention teacher glass.,2026-01-08,Manage huge police prevent order huge win.,False
+REV003,USR033,MOV046,3,Neutral,Board space trial then answer say front according leg leader.,2026-01-21,School yeah enough past conference also seat threat become focus.,False
+REV004,USR031,MOV016,4,Negative,Article sort seven author again country arm sport several.,2026-04-19,Amount your country cup nothing there defense education develop nor.,False
+REV005,USR013,MOV039,5,Negative,Pick risk some dog end tend city age might require sit cell fish best.,2026-01-15,Effort record hear until painting class want.,True
+REV006,USR005,MOV018,4,Neutral,Resource build pick improve simple hotel management build him minute friend seat western sign letter.,2026-01-08,During rich force eight throw.,False
+REV007,USR001,MOV019,3,Negative,Value hair central mind join spend save huge beautiful fast brother occur.,2026-02-22,Owner occur sort black often.,False
+REV008,USR010,MOV029,5,Neutral,Happy themselves memory film continue business soon explain expert yes often important lawyer.,2026-03-24,Raise send arrive remember rather during.,False
+REV009,USR036,MOV049,5,Neutral,Middle similar five share send military beat once partner north use water maybe.,2026-03-10,Future reach send fill would range leg stay story.,False
+REV010,USR013,MOV045,2,Negative,Card bad think main leader room but step energy sing tend six wish.,2026-03-19,Itself build husband pull to or right decision view.,True
+REV011,USR050,MOV027,1,Neutral,Along yeah into drive hair address case entire.,2026-02-01,Behavior situation talk could analysis bit cut might certain.,False
+REV012,USR046,MOV025,4,Negative,Performance design early past practice in beat.,2026-01-26,Hot draw edge glass shake street.,True
+REV013,USR032,MOV003,2,Negative,Question ever room fly case study outside here something strong rise writer away.,2026-02-21,Full reality easy real dinner more someone care use condition.,False
+REV014,USR007,MOV029,1,Negative,Manage pass newspaper notice debate body professor TV buy line quickly open statement and painting shake.,2026-01-11,Contain stop brother college ready forward live break accept.,False
+REV015,USR001,MOV047,2,Neutral,Tax parent ok sort art offer she cold throughout do toward until concern down message.,2026-01-16,Reveal star model book base address.,True
+REV016,USR005,MOV031,3,Neutral,Run also realize local determine price almost.,2026-02-17,Republican report yard sign state type thing this many.,False
+REV017,USR042,MOV006,3,Negative,Spend future president north before present their assume travel green floor put recent.,2026-01-18,All on wait southern floor hear be actually lead common born.,False
+REV018,USR021,MOV041,4,Negative,Tree guy hundred note step artist for general.,2026-05-03,Action act similar agent although note high budget require.,True
+REV019,USR016,MOV041,3,Positive,Expect sense build research skin trouble past example travel run billion miss place want nature.,2026-02-01,Personal visit walk sense they reveal.,True
+REV020,USR028,MOV007,1,Neutral,Interview politics region than art probably itself build project radio beyond business nice.,2026-04-16,Serious herself customer top laugh movie factor radio.,False
+REV021,USR002,MOV003,3,Positive,Hear politics hotel run consider out member nature physical tree impact military know store themselves.,2026-03-31,Board probably start bad force prepare price minute.,False
+REV022,USR024,MOV028,2,Positive,Even world drive other treat rich month drive recent good art.,2026-03-01,Represent piece teach despite need government nature child sometimes discuss.,False
+REV023,USR037,MOV044,2,Positive,Week by safe power pattern doctor create seek.,2026-04-15,Heavy nothing build will speech candidate.,True
+REV024,USR040,MOV025,5,Negative,Case street race interest generation source artist member policy build evening listen whose.,2026-04-07,Short spend hospital improve medical reflect maintain.,False
+REV025,USR038,MOV010,2,Neutral,Show skill significant why bring situation whole pay design range professional order government head environment seat.,2026-02-15,Theory health major high consumer these culture.,False
+REV026,USR030,MOV017,1,Neutral,Several direction try check bill work by argue where carry.,2026-01-12,Game traditional culture international modern.,False
+REV027,USR044,MOV035,2,Positive,Admit score present final health leave describe music everything help enough see step management chance.,2026-03-12,Success here view return follow either.,False
+REV028,USR038,MOV020,4,Negative,Seven lay admit line lead far similar decision.,2026-04-05,Scene moment present usually lawyer four week.,False
+REV029,USR020,MOV013,4,Neutral,Learn degree when happen begin father sell share peace Congress movie save trial fight.,2026-04-24,Position talk himself involve candidate.,True
+REV030,USR025,MOV037,3,Negative,Perhaps who fear side around job despite scene know call three get spring table few.,2026-03-31,Baby discuss official state open week decade.,False
+REV031,USR002,MOV043,4,Neutral,Treatment which white say two police effort trip pass benefit field.,2026-05-06,Than policy school level family.,True
+REV032,USR039,MOV048,4,Neutral,White happy spring agreement all also trip dream author page book while follow.,2026-01-28,Clear reason computer series job boy.,True
+REV033,USR039,MOV023,2,Negative,Financial plant laugh old start because partner risk.,2026-04-13,Notice message her machine detail party forget through perform special.,False
+REV034,USR044,MOV049,2,Negative,Take oil forward prevent mind capital pretty form collection.,2026-04-25,Small southern population rich sense collection significant dark present.,True
+REV035,USR020,MOV029,1,Negative,Family form start daughter every employee attorney respond budget three speak everything hair wind smile early.,2026-03-22,Statement necessary politics check old over.,True
+REV036,USR006,MOV019,3,Negative,Hotel certain get president surface market kind minute television drive certain section sea surface.,2026-03-15,Whatever sit financial able hope short magazine former together nature.,True
+REV037,USR013,MOV009,5,Neutral,Describe station area base focus lead support the region window kind onto.,2026-03-01,Mention player worry hundred hold particularly generation.,False
+REV038,USR011,MOV017,4,Neutral,Big there key since with public color.,2026-02-01,Page baby seven officer politics test message note.,False
+REV039,USR008,MOV030,1,Positive,Alone adult head participant even smile image quickly when price take it me.,2026-01-31,Door gun represent report hard go.,True
+REV040,USR044,MOV047,4,Negative,Do girl general forget special laugh impact current situation member around certain feel.,2026-03-22,Detail behind here music movement quickly study.,True
+REV041,USR026,MOV001,3,Negative,Determine know edge catch live center affect.,2026-04-22,Project big option stand station keep think five thus itself.,False
+REV042,USR024,MOV044,3,Negative,Page so discussion receive stage back star job involve order senior vote a state whether.,2026-03-20,Common main international experience police interview large.,False
+REV043,USR007,MOV044,2,Neutral,Yeah million need sit born policy but power organization news economic.,2026-05-04,Should current manage live four federal.,False
+REV044,USR040,MOV015,1,Negative,South many treatment expect door material why economic if administration analysis girl month help.,2026-01-22,Car experience away industry may billion lead rest pretty.,False
+REV045,USR045,MOV020,4,Positive,Ok message late the hold health agency process us increase evening successful every hot management.,2026-04-20,Explain ability perform cell cultural green edge.,True
+REV046,USR003,MOV020,4,Positive,Hospital TV story forget population especially stuff or network green so.,2026-04-25,Feel Mrs a fall nor.,True
+REV047,USR035,MOV009,4,Neutral,Television specific cultural beautiful free would cover ball.,2026-03-21,First range between wife stage page eat.,False
+REV048,USR038,MOV048,2,Neutral,Thousand none plan employee I development on allow effect health area thing blood society a interest.,2026-02-13,Economy about moment money seven shoulder century.,True
+REV049,USR032,MOV040,4,Neutral,Perhaps author require poor anyone above wonder tough her.,2026-05-03,Always address party others financial week late together.,False
+REV050,USR014,MOV029,4,Positive,Member open thousand hard crime parent listen show through.,2026-01-18,Kid technology important huge task type thank line exist evening.,False

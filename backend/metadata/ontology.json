@@ -1,0 +1,65 @@
+{
+  "movies": {
+    "source_type": "sql",
+    "description": "Movie performance data, titles performed best consider box office, this table contains all title related details for queries related to titles use this data example: Stellar Run, Dark Orbit, Last Kingdom",
+    "table_name": "movies",
+    "columns": [
+      "movie_id",
+      "title",
+      "genre",
+      "release_year",
+      "budget_million_usd",
+      "box_office_million_usd"
+    ]
+  },
+
+  "viewers": {
+    "source_type": "sql",
+    "description": "Viewer demographics",
+    "table_name": "viewers",
+    "columns": [
+      "viewer_id",
+      "city",
+      "age",
+      "subscription_type",
+      "watch_hours_per_week"
+    ]
+  },
+
+  "watch_activity": {
+    "source_type": "sql",
+    "description": "Watch activity tracking",
+    "table_name": "watch_activity",
+    "columns": [
+      "viewer_id",
+      "movie_id",
+      "watch_duration_minutes",
+      "completion_percentage",
+      "device_type"
+    ]
+  },
+
+  "regional_performance": {
+    "source_type": "csv",
+    "description": "Regional engagement analytics",
+    "file_name": "regional_performance.csv",
+    "columns": [
+      "city",
+      "monthly_active_users",
+      "subscription_growth_percent",
+      "revenue_usd"
+    ]
+  },
+
+  "marketing_spend": {
+    "source_type": "csv",
+    "description": "Marketing campaign performance",
+    "file_name": "marketing_spend.csv",
+    "columns": ["campaign_name", "spend_usd", "conversion_rate"]
+  },
+
+  "pdf_reports": {
+    "source_type": "pdf",
+    "description": "Executive reports and policies"
+  }
+}
